@@ -27,9 +27,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v5/skills-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v5/skills-light.svg">
-    <img src="./skill-showcase-v5/skills-dark.svg" width="100%" alt="Technical Skills — 23 animated slides prioritized from Cybersecurity, AWS and Cloud Computing, and Network Security, through SOC, ethical hacking, forensics, incident response, OSINT, Web Application Security, Linux, cryptography, CTF, Tahafuz AI, AI and computer vision, Python, databases, web development, WordPress, e-commerce, SEO and IT documentation. Evidence-based English descriptions, distinct animations and tool icon timelines.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v6/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v6/skills-light.svg">
+    <img src="./skill-showcase-v6/skills-dark.svg" width="100%" alt="Technical Skills — 23 animated slides prioritized from Cybersecurity, AWS and Cloud Computing, and Network Security, through SOC, ethical hacking, forensics, incident response, OSINT, Web Application Security, Linux, cryptography, CTF, Tahafuz AI, AI and computer vision, Python, databases, web development, WordPress, e-commerce, SEO and IT documentation. Six evidence-based work points per slide, distinct animations, thirty-second timing and synchronized gradient progress with tool icon pop-outs.">
   </picture>
 </div>
 
