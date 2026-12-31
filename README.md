@@ -19,17 +19,17 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v2/about-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v2/about-light.svg">
-    <img src="./skill-showcase-v2/about-dark.svg" width="100%" alt="About Us: I'm Muhammad Umair, a BS Information Technology student at Virtual University of Pakistan, based in Multan. I have practical experience in WordPress and Shopify development at SE Software Technologies and technical SEO at Alhuda I.T. Institute. My cybersecurity work spans authorized assessment labs, network security, security operations and digital forensics. I also develop applied AI projects, including Tahafuz AI and RaahBin AI, at different stages of development. As a member of Shadow Attackers, I qualified with my team for the National Finals of the Digital Pakistan Cybersecurity Hackathon. My focus is on building secure, useful technology.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v7/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v7/about-light.svg">
+    <img src="./skill-showcase-v7/about-dark.svg" width="100%" alt="About Us: I’m Muhammad Umair from Multan, Pakistan, a BS Information Technology student at Virtual University of Pakistan with a focus on cybersecurity and network security. I began my career in web development, working with WordPress, Shopify, HTML, CSS, PHP and SEO for client projects at SE Software Technologies and Alhuda I.T. Institute. Today, I focus on ethical hacking, authorized security assessments, defensive security, digital forensics and cloud computing. My training includes NAVTTC Cyber Security (CEH curriculum, Grade A+), Junior Cyber Defender, Cisco Cybersecurity Essentials, CCNA: Introduction to Networks, Programming Essentials in C++, Advanced Cyber Security with Alkhidmat Bano Qabil, and a Forage × Mastercard cybersecurity job simulation. I have also completed ISC2 Certified in Cybersecurity (CC). I practice with Kali Linux, Nmap, Metasploit, Burp Suite, Wireshark, Gobuster and John the Ripper in controlled environments. In the Hackerverse DFIR CTF 2026, I scored 2,000 out of 2,000 and ranked in the global top 30. My team, Shadow Attackers, also qualified for the National Finals of the 5th Digital Pakistan Cybersecurity Hackathon after competing in the Multan regional rounds. My personal projects include Tahafuz AI, a scam investigation prototype, and RaahBin AI, an ongoing road-damage detection project. I continue to develop my AWS and Huawei Cloud skills. My goal is to work in ethical hacking or penetration testing, help protect systems and people, and create practical, secure technology.">
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v6/skills-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v6/skills-light.svg">
-    <img src="./skill-showcase-v6/skills-dark.svg" width="100%" alt="Technical Skills — 23 animated slides prioritized from Cybersecurity, AWS and Cloud Computing, and Network Security, through SOC, ethical hacking, forensics, incident response, OSINT, Web Application Security, Linux, cryptography, CTF, Tahafuz AI, AI and computer vision, Python, databases, web development, WordPress, e-commerce, SEO and IT documentation. Six evidence-based work points per slide, distinct animations, thirty-second timing and synchronized gradient progress with tool icon pop-outs.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v7/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v7/skills-light.svg">
+    <img src="./skill-showcase-v7/skills-dark.svg" width="100%" alt="Technical Skills — 23 animated slides prioritized from Cybersecurity, AWS and Cloud Computing, and Network Security, through SOC, ethical hacking, forensics, incident response, OSINT, Web Application Security, Linux, cryptography, CTF, Tahafuz AI, AI and computer vision, Python, databases, web development, WordPress, e-commerce, SEO and IT documentation. Detailed skill paragraphs, six evidence-based work points, thirty-second slides with two illustrations switching at the midpoint, slim gradient progress and tool icon pop-outs.">
   </picture>
 </div>
 
