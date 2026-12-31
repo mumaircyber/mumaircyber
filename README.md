@@ -33,29 +33,48 @@
   </picture>
 </div>
 
-## Featured Work
 
-Selected projects and professional experience, with real project descriptions, clear stages, and public evidence.
+<br>
 
 <div align="center">
-  <a href="./portfolio-proof/tahafuz-ai.md"><img src="./portfolio-proof/tahafuz-ai.svg" width="48%" alt="Tahafuz AI case study"></a>
-  <a href="./portfolio-proof/network-security-lab.md"><img src="./portfolio-proof/network-security-lab.svg" width="48%" alt="Network Security Lab case study"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v2/heading-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v2/heading-light.svg">
+    <img src="./portfolio-proof-v2/heading-dark.svg" width="100%" alt="Featured Projects — selected work">
+  </picture>
 </div>
 
 <div align="center">
-  <a href="./portfolio-proof/web-development.md"><img src="./portfolio-proof/web-development.svg" width="48%" alt="Web Development & SEO case study"></a>
-  <a href="./portfolio-proof/cosmo-vitals.md"><img src="./portfolio-proof/cosmo-vitals.svg" width="48%" alt="Cosmo Vitals case study"></a>
+  <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/tahafuz-ai.md" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v2/tahafuz-ai-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v2/tahafuz-ai-light.svg">
+    <img src="./portfolio-proof-v2/tahafuz-ai-dark.svg" width="100%" alt="Tahafuz AI — personal scam investigation project">
+  </picture></a>
 </div>
 
-**Explore the public project links:** [Tahafuz AI on LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/) · [NASA Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [Cosmo Vitals application](https://support.mumair.site) · [Personal portfolio](https://muhammad-umair-3d-portfolio.pro-bo-9779.chatgpt.site/)
+<div align="center">
+  <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/network-security-lab.md" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v2/network-security-lab-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v2/network-security-lab-light.svg">
+    <img src="./portfolio-proof-v2/network-security-lab-dark.svg" width="100%" alt="Network Security Assessment — controlled lab work">
+  </picture></a>
+</div>
 
-### Additional projects
+<div align="center">
+  <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/web-development.md" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v2/web-development-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v2/web-development-light.svg">
+    <img src="./portfolio-proof-v2/web-development-dark.svg" width="100%" alt="Web Development & SEO — professional client work">
+  </picture></a>
+</div>
 
-| Project | Focus | Stage |
-| --- | --- | --- |
-| RaahBin AI | Road-damage detection and dataset preparation | In development |
-| Nigehbaan AI | Computer vision for traffic safety | Evaluation build |
-| Vanta Studio | Authorized video effects | In development |
+<div align="center">
+  <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/cosmo-vitals.md" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v2/cosmo-vitals-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v2/cosmo-vitals-light.svg">
+    <img src="./portfolio-proof-v2/cosmo-vitals-dark.svg" width="100%" alt="Cosmo Vitals — NASA Space Apps team project">
+  </picture></a>
+</div>
 
 ## Credentials & Achievements
 
