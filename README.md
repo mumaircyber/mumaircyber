@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./radar-terminal/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./radar-terminal/light.svg">
-    <img src="./radar-terminal/dark.svg" width="100%" alt="Muhammad Umair — a compact 60-second terminal-style radar vector-dot X-ray avatar with dual scan introduction with portrait flicker and glitch title and four rotating education, web experience, cybersecurity labs, RaahBin AI, Tahafuz AI and mission text sets and scrolling skills ticker, followed by 13 independently themed 14-second skill banners with distinct animated entrances and timelines, covering cybersecurity, AI and web development.">
+    <source media="(prefers-color-scheme: dark)" srcset="./radar-gradient/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./radar-gradient/light.svg">
+    <img src="./radar-gradient/dark.svg" width="100%" alt="Muhammad Umair — a compact 60-second gradient radar vector-dot X-ray avatar with dual scan introduction with portrait flicker and glitch title and four rotating education, web experience, cybersecurity labs, RaahBin AI, Tahafuz AI and mission text sets and scrolling skills ticker, followed by 13 independently themed 14-second skill banners with distinct animated entrances and timelines, covering cybersecurity, AI and web development.">
   </picture>
 </p>
 
