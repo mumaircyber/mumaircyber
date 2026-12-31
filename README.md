@@ -6,6 +6,8 @@
   </picture>
 </div>
 
+<br>
+
 <div align="center">
   <a href="https://muhammad-umair-3d-portfolio.pro-bo-9779.chatgpt.site/" target="_blank" rel="noopener noreferrer"><img src="./profile-links-padded/portfolio.svg" height="46" width="130" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mumair-cyber-expert/" target="_blank" rel="noopener noreferrer"><img src="./profile-links-padded/linkedin.svg" height="46" width="130" alt="LinkedIn"></a>
@@ -17,17 +19,17 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./about-simple/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./about-simple/light.svg">
-    <img src="./about-simple/dark.svg" width="100%" alt="About Us: I’m Muhammad Umair, a BS Information Technology student at Virtual University of Pakistan, based in Multan. My experience includes WordPress development at SE Software Technologies and technical SEO at Alhuda I.T. Institute. I explore cybersecurity through authorized penetration-testing labs, network security, security operations, digital forensics and cloud computing, including hands-on PSEB training. My applied AI projects include Tahafuz AI, RaahBin AI, Nigehbaan AI and Vanta Studio, at different stages of development. In December 2026, my team Shadow Attackers qualified for the National Finals of the Digital Pakistan Cybersecurity Hackathon. My goal is to build practical, secure technology and keep improving my skills.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v2/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v2/about-light.svg">
+    <img src="./skill-showcase-v2/about-dark.svg" width="100%" alt="About Us: I'm Muhammad Umair, a BS Information Technology student at Virtual University of Pakistan, based in Multan. I have practical experience in WordPress and Shopify development at SE Software Technologies and technical SEO at Alhuda I.T. Institute. My cybersecurity work spans authorized assessment labs, network security, security operations and digital forensics. I also develop applied AI projects, including Tahafuz AI and RaahBin AI, at different stages of development. As a member of Shadow Attackers, I qualified with my team for the National Finals of the Digital Pakistan Cybersecurity Hackathon. My focus is on building secure, useful technology.">
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-separated/skills-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile-separated/skills-light.svg">
-    <img src="./profile-separated/skills-dark.svg" width="100%" alt="Technical Skills Showcase — thirteen animated slides: Cybersecurity, Security Operations, Network Security, Ethical Hacking, Digital Forensics, AI and Computer Vision, WordPress, Web Development, E-Commerce, Technical SEO, Python and Automation, Databases and APIs, and Cloud Security. Each slide has its own theme and fourteen-second animated timeline.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v2/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v2/skills-light.svg">
+    <img src="./skill-showcase-v2/skills-dark.svg" width="100%" alt="Technical Skills Showcase — thirteen animated slides: Cybersecurity, Security Operations, Network Security, Ethical Hacking, Digital Forensics, AI and Computer Vision, WordPress, Web Development, E-Commerce, Technical SEO, Python and Automation, Databases and APIs, and Cloud Security. Each slide has a distinct transition, twenty-second duration, verified CV-based details, and a colored icon timeline.">
   </picture>
 </div>
 
