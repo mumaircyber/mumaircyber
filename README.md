@@ -17,9 +17,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./about-us/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./about-us/light.svg">
-    <img src="./about-us/dark.svg" width="100%" alt="About Us — Muhammad Umair. BS Information Technology at Virtual University of Pakistan, expected 2027; WordPress development at SE Software Technologies and technical SEO projects at Alhuda I.T. Institute. Hands-on cybersecurity training including Cisco Cybersecurity Essentials, Junior Cyber Defender and NAVTTC CEH curriculum. Team Shadow Attackers qualified for the national cybersecurity hackathon finals in December 2026. Selected projects: Tahafuz AI, RaahBin AI, Nigehbaan AI and Vanta Studio.">
+    <source media="(prefers-color-scheme: dark)" srcset="./about-simple/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./about-simple/light.svg">
+    <img src="./about-simple/dark.svg" width="100%" alt="About Us: I’m Muhammad Umair, a BS Information Technology student at Virtual University of Pakistan, based in Multan. My experience includes WordPress development at SE Software Technologies and technical SEO at Alhuda I.T. Institute. I explore cybersecurity through authorized penetration-testing labs, network security, security operations, digital forensics and cloud computing, including hands-on PSEB training. My applied AI projects include Tahafuz AI, RaahBin AI, Nigehbaan AI and Vanta Studio, at different stages of development. In December 2026, my team Shadow Attackers qualified for the National Finals of the Digital Pakistan Cybersecurity Hackathon. My goal is to build practical, secure technology and keep improving my skills.">
   </picture>
 </div>
 
