@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="52" viewBox="0 0 188 52" role="img">
+<title>REPOSITORIES</title><desc>GITHUB PROJECTS; animated glass profile link</desc>
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#162A40"/><stop offset=".55" stop-color="#0D172D"/><stop offset="1" stop-color="#B8C7DC" stop-opacity=".42"/></linearGradient>
+ <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B8C7DC" stop-opacity=".26"/><stop offset="1" stop-color="#B8C7DC" stop-opacity=".06"/></linearGradient>
+ <linearGradient id="sheen"><stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".48" stop-color="#FFFFFF" stop-opacity=".19"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+ <clipPath id="btn"><path d="M11 4.5H171L184 16V40Q184 47.5 176 47.5H12L4 39V12Q4 4.5 11 4.5Z"/></clipPath>
+</defs>
+<path d="M11 7H171L184 18V42Q184 50 176 50H12L4 41V14Q4 7 11 7Z" fill="#0B1428" opacity=".18"/>
+<path d="M11 4.5H171L184 16V40Q184 47.5 176 47.5H12L4 39V12Q4 4.5 11 4.5Z" fill="#0B1428" stroke="#33465D" stroke-width="1.2"/>
+<g clip-path="url(#btn)"><rect x="4" y="4" width="180" height="44" fill="url(#body)"/>
+ <path d="M8 11L8 8H168" stroke="#FFFFFF" stroke-opacity=".20" fill="none" stroke-width=".8"/>
+ <path d="M5 35V15Q5 5 13 5H171L183 16V40Q183 46 176 46H13Z" fill="none" stroke="#B8C7DC" stroke-opacity=".36"/>
+ <rect x="-58" y="1" width="55" height="51" fill="url(#sheen)" transform="skewX(-16)"><animate attributeName="x" values="-65;-65;242;242" keyTimes="0;.18;.48;1" dur="6.4s" begin="1.11s" repeatCount="indefinite"/></rect>
+ <path d="M7 13V10Q7 6 13 6H171L181 16V39Q181 45 175 45H14L7 38Z" fill="none" stroke="#B8C7DC" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="31 395" stroke-dashoffset="0" opacity=".94"><animate attributeName="stroke-dashoffset" from="0" to="-426" dur="5.5s" begin="1.11s" repeatCount="indefinite"/></path>
+</g>
+<rect x="11.5" y="11" width="31" height="30" rx="8" fill="url(#tile)" stroke="#B8C7DC" stroke-opacity=".52" stroke-width=".8"/>
+<g color="#B8C7DC" transform="translate(17.4 16.2) scale(.80)"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.93c.56.1.77-.25.77-.54v-2.08c-3.13.68-3.79-1.33-3.79-1.33-.51-1.31-1.25-1.66-1.25-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.16 1.74 1.16 1.01 1.73 2.65 1.23 3.3.94.1-.73.39-1.23.71-1.51-2.5-.28-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.14-1.46 3.09-1.16 3.09-1.16.62 1.55.24 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.33-2.64 5.28-5.16 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></g>
+<text x="51" y="23" fill="#F7FAFD" font-family="Arial,Helvetica,sans-serif" font-size="13.1" font-weight="800" letter-spacing=".25">REPOSITORIES</text>
+<text x="51" y="34.5" fill="#B8C7DC" font-family="Arial,Helvetica,sans-serif" font-size="6.8" font-weight="700" letter-spacing=".55">GITHUB PROJECTS</text>
+<path d="M170 24L176 24M173 21L176 24L173 27" stroke="#B8C7DC" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity=".78"><animate attributeName="opacity" values=".6;1;.6" dur="3.6s" begin="1.11s" repeatCount="indefinite"/></path>
+</svg>
