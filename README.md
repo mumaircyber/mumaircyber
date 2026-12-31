@@ -25,11 +25,13 @@
   </picture>
 </div>
 
+## Technical Skills
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v2/skills-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v2/skills-light.svg">
-    <img src="./skill-showcase-v2/skills-dark.svg" width="100%" alt="Technical Skills Showcase — thirteen animated slides: Cybersecurity, Security Operations, Network Security, Ethical Hacking, Digital Forensics, AI and Computer Vision, WordPress, Web Development, E-Commerce, Technical SEO, Python and Automation, Databases and APIs, and Cloud Security. Each slide has a distinct transition, twenty-second duration, verified CV-based details, and a colored icon timeline.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v3/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v3/skills-light.svg">
+    <img src="./skill-showcase-v3/skills-dark.svg" width="100%" alt="Technical Skills Showcase — thirteen animated slides: Cybersecurity, Security Operations, Network Security, Ethical Hacking, Digital Forensics, AI and Computer Vision, WordPress, Web Development, E-Commerce, Technical SEO, Python and Automation, Databases and APIs, and Cloud Security. Each slide has a distinct transition, twenty-second duration, verified CV-based details, and a colored icon timeline.">
   </picture>
 </div>
 
