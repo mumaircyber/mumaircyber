@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="52" viewBox="0 0 188 52" role="img">
+<title>BIG BRAINS</title><desc>LEARNING PORTFOLIO; animated glass profile link</desc>
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#162A40"/><stop offset=".55" stop-color="#0D172D"/><stop offset="1" stop-color="#B5A3FF" stop-opacity=".42"/></linearGradient>
+ <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B5A3FF" stop-opacity=".26"/><stop offset="1" stop-color="#B5A3FF" stop-opacity=".06"/></linearGradient>
+ <linearGradient id="sheen"><stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".48" stop-color="#FFFFFF" stop-opacity=".19"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+ <clipPath id="btn"><path d="M11 4.5H171L184 16V40Q184 47.5 176 47.5H12L4 39V12Q4 4.5 11 4.5Z"/></clipPath>
+</defs>
+<path d="M11 7H171L184 18V42Q184 50 176 50H12L4 41V14Q4 7 11 7Z" fill="#0B1428" opacity=".18"/>
+<path d="M11 4.5H171L184 16V40Q184 47.5 176 47.5H12L4 39V12Q4 4.5 11 4.5Z" fill="#0B1428" stroke="#33465D" stroke-width="1.2"/>
+<g clip-path="url(#btn)"><rect x="4" y="4" width="180" height="44" fill="url(#body)"/>
+ <path d="M8 11L8 8H168" stroke="#FFFFFF" stroke-opacity=".20" fill="none" stroke-width=".8"/>
+ <path d="M5 35V15Q5 5 13 5H171L183 16V40Q183 46 176 46H13Z" fill="none" stroke="#B5A3FF" stroke-opacity=".36"/>
+ <rect x="-58" y="1" width="55" height="51" fill="url(#sheen)" transform="skewX(-16)"><animate attributeName="x" values="-65;-65;242;242" keyTimes="0;.18;.48;1" dur="6.4s" begin="1.85s" repeatCount="indefinite"/></rect>
+ <path d="M7 13V10Q7 6 13 6H171L181 16V39Q181 45 175 45H14L7 38Z" fill="none" stroke="#B5A3FF" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="31 395" stroke-dashoffset="0" opacity=".94"><animate attributeName="stroke-dashoffset" from="0" to="-426" dur="5.5s" begin="1.85s" repeatCount="indefinite"/></path>
+</g>
+<rect x="11.5" y="11" width="31" height="30" rx="8" fill="url(#tile)" stroke="#B5A3FF" stroke-opacity=".52" stroke-width=".8"/>
+<g color="#B5A3FF" transform="translate(17.4 16.2) scale(.80)"><path d="M12 4c-2.6-2.7-7.2-1.3-7.2 2.5-2.5.6-3.6 2.6-2.4 4.7-1.8 1.8-.7 4.8 1.7 5.1.3 4.1 5.3 5.5 7.9 2.9 2.6 2.6 7.6 1.2 7.9-2.9 2.4-.3 3.5-3.3 1.7-5.1 1.2-2.1.1-4.1-2.4-4.7 0-3.8-4.6-5.2-7.2-2.5v15M5.3 8.5l3 1.5m-4.2 4 4.6-.6m10-4.9-3 1.5m4.2 4-4.6-.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="51" y="23" fill="#F7FAFD" font-family="Arial,Helvetica,sans-serif" font-size="13.1" font-weight="800" letter-spacing=".25">BIG BRAINS</text>
+<text x="51" y="34.5" fill="#B5A3FF" font-family="Arial,Helvetica,sans-serif" font-size="6.8" font-weight="700" letter-spacing=".55">LEARNING PORTFOLIO</text>
+<path d="M170 24L176 24M173 21L176 24L173 27" stroke="#B5A3FF" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity=".78"><animate attributeName="opacity" values=".6;1;.6" dur="3.6s" begin="1.85s" repeatCount="indefinite"/></path>
+</svg>
