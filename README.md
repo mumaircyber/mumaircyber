@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./compact-console/console.svg" width="100%" alt="Muhammad Umair — BS IT student, WordPress developer and SEO experience; cybersecurity, AI and web development. Fictional animated cyber defense simulation.">
+  <img src="./compact-console/console-v2.svg" width="100%" alt="Muhammad Umair — BS IT student, WordPress developer and SEO experience; cybersecurity, AI and web development. Fictional animated cyber defense simulation.">
 </p>
 
 <p align="center">
