@@ -15,7 +15,13 @@
   <a href="mailto:mumaircyber@gmail.com"><img src="./profile-links-padded/email.svg" height="46" width="130" alt="Email"></a>
 </div>
 
-I'm Muhammad Umair, a BS IT student at Virtual University with WordPress development and technical SEO experience. I explore cybersecurity, security operations and applied AI through projects and authorized labs.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./about-us/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./about-us/light.svg">
+    <img src="./about-us/dark.svg" width="100%" alt="About Us — Muhammad Umair. BS Information Technology at Virtual University of Pakistan, expected 2027; WordPress development at SE Software Technologies and technical SEO projects at Alhuda I.T. Institute. Hands-on cybersecurity training including Cisco Cybersecurity Essentials, Junior Cyber Defender and NAVTTC CEH curriculum. Team Shadow Attackers qualified for the national cybersecurity hackathon finals in December 2026. Selected projects: Tahafuz AI, RaahBin AI, Nigehbaan AI and Vanta Studio.">
+  </picture>
+</div>
 
 <details>
 <summary>Selected personal projects and current stages</summary>
