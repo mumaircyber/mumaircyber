@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./particle-showcase/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./particle-showcase/light.svg">
-    <img src="./particle-showcase/dark.svg" width="100%" alt="Muhammad Umair — a 30-second personal introduction followed by 13 14-second skill banners with particle assembly and dissolve, covering cybersecurity, AI and web development.">
+    <source media="(prefers-color-scheme: dark)" srcset="./cinema-skills/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./cinema-skills/light.svg">
+    <img src="./cinema-skills/dark.svg" width="100%" alt="Muhammad Umair — a 30-second photo introduction assembled from particles, followed by 13 independently themed 14-second skill banners with distinct animated entrances and timelines, covering cybersecurity, AI and web development.">
   </picture>
 </p>
 
