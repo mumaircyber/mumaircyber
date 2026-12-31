@@ -1,55 +1,66 @@
 <p align="center">
-  <img src="./portfolio-dashboard/hero.svg" width="100%" alt="Muhammad Umair — founder of UM Technology, developer and cybersecurity learner. Innovate. Automate. Secure.">
+  <img src="./personal-neon/hero.svg" width="100%" alt="Muhammad Umair | Personal developer portfolio | Cybersecurity, AI and web development">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mumair-cyber-expert/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://tryhackme.com/p/shadowattackers"><strong>TryHackMe</strong></a> &nbsp; · &nbsp;
-  <a href="https://medium.com/@shadowattackers"><strong>Medium</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/mumaircyber?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:mumaircyber@gmail.com"><strong>Email</strong></a>
+### Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mumair-cyber-expert/"><img src="./personal-neon/linkedin.svg" alt="LinkedIn" height="29"></a>
+  <a href="https://tryhackme.com/p/shadowattackers"><img src="./personal-neon/tryhackme.svg" alt="TryHackMe" height="29"></a>
+  <a href="https://medium.com/@shadowattackers"><img src="./personal-neon/medium.svg" alt="Medium" height="29"></a>
+  <a href="https://github.com/mumaircyber?tab=repositories"><img src="./personal-neon/repos.svg" alt="GitHub repositories" height="29"></a>
+  <a href="mailto:mumaircyber@gmail.com"><img src="./personal-neon/email.svg" alt="Email" height="29"></a>
 </p>
 
-<p align="center">
-  <img src="./portfolio-dashboard/about.svg" width="100%" alt="About me: BSIT student at Virtual University, with WordPress and technical SEO experience. Four featured projects, three focus areas, two experience entries and one featured public lab.">
-</p>
+### About me
 
-I'm **Muhammad Umair**, a developer based in Multan, Pakistan, and founder of **UM Technology**. I build and study software at the intersection of web development, cybersecurity and AI. I care about evidence that people can inspect and correct, not just automated results.
+<img align="right" src="./personal-neon/avatar.svg" width="185" alt="Animated original developer illustration with a laptop">
 
-<p align="center">
-  <img src="./portfolio-dashboard/projects.svg" width="100%" alt="Selected projects: Tahafuz AI (functional prototype), RaahBin AI (in development), Nigehbaan AI (evaluation build), Vanta Studio (in development).">
-</p>
+Hi! I'm **Muhammad Umair**, a BS Information Technology student at the Virtual University of Pakistan.
 
-<details>
-<summary><strong>Project details and current status</strong></summary>
+- 🛡️ Exploring cybersecurity, network security and security operations.
+- 💻 Experienced in WordPress development and technical SEO.
+- 🧠 Learning AI, computer vision and practical software development.
+- 🔍 Building projects with transparent results and human review.
+- 🧪 Practicing cybersecurity in authorized labs and CTF environments.
+- 📍 Multan, Pakistan.
 
-| Project | Purpose | Status |
+<br clear="right">
+
+### My focus
+
+| 🛡️ Cybersecurity | 💻 Web Development | 🤖 AI & Software |
 | :-- | :-- | :-- |
-| **Tahafuz AI** | Scam analysis of links, messages, screenshots and QR codes; explain risk signals. | Functional prototype |
-| **RaahBin AI** | Inspect proposed road-damage labels and prepare verified data for model training. | In development |
-| **Nigehbaan AI** | Help reviewers assess alerts and proposed plate readings from recorded traffic footage. | Evaluation build |
-| **Vanta Studio** | Preview and review portrait effects on authorized video. | In development |
+| Network security | WordPress & Shopify | Python |
+| Linux & Wireshark | PHP & JavaScript | Node.js & Express |
+| Security operations | HTML & CSS | OpenCV & YOLO |
+| Ethical hacking labs | MySQL & technical SEO | Data and automation |
 
-</details>
+### What I'm building
 
-### Public work
+| Project | Purpose | Current stage |
+| :-- | :-- | :-- |
+| **Tahafuz AI** | Scam analysis of messages, links, screenshots and QR codes. | Functional prototype |
+| **RaahBin AI** | Road damage labeling and preparing training data. | In development |
+| **Nigehbaan AI** | Review helmet alerts and proposed plate readings. | Evaluation build |
+| **Vanta Studio** | Review portrait effects on authorized video footage. | In development |
 
-[**CTF Challenges · Boolean**](https://github.com/mumaircyber/ctf-challenges-boolean) — cybersecurity learning and challenge practice.
+**Public repository:** [CTF Challenges · Boolean](https://github.com/mumaircyber/ctf-challenges-boolean)
 
-[Browse my public repositories →](https://github.com/mumaircyber?tab=repositories)
+### Experience & learning
+
+- **WordPress Developer** · SE Software Technologies
+- **SEO Specialist** · Alhuda I.T. Institute
+- Selected training: Cisco Cybersecurity Essentials, CCNA Introduction to Networks coursework, NCERT Junior Cyber Defender, and NAVTTC Cybersecurity Training.
+
+### GitHub stats
 
 <p align="center">
-  <img src="./portfolio-dashboard/toolkit.svg" width="100%" alt="Toolkit: WordPress, Shopify, PHP, HTML, CSS, JavaScript, MySQL, Python, Node.js, Express, SQLite, OpenCV, YOLO, Linux, Wireshark, Nmap, Burp Suite, Git and GitHub.">
+  <img src="./personal-neon/stats.svg" width="100%" alt="Public GitHub snapshot as of December 31, 2026: two public repositories, zero followers, two following, one starred repository.">
 </p>
 
-<p align="center">
-  <img src="./portfolio-dashboard/experience.svg" width="100%" alt="WordPress development at SE Software Technologies, SEO at Alhuda I.T. Institute; Cisco cybersecurity and networking coursework, NCERT Junior Cyber Defender, NAVTTC cybersecurity training.">
-</p>
+[Live contributions and activity](https://github.com/mumaircyber#user-activity-overview) · [Explore my repositories](https://github.com/mumaircyber?tab=repositories)
 
 <p align="center">
-  <img src="./portfolio-dashboard/footer.svg" width="100%" alt="UM Technology — Innovate. Automate. Secure. Muhammad Umair, Multan, Pakistan.">
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mumair-cyber-expert/"><strong>Let's connect on LinkedIn</strong></a> · <a href="mailto:mumaircyber@gmail.com">Project inquiries</a>
+  <img src="./personal-neon/footer.svg" width="100%" alt="Keep learning. Keep building.">
 </p>
