@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./dark.svg" width="100%" alt="Muhammad Umair — BSIT student and developer, cybersecurity, AI, web development and SEO. An illustrated ASCII cyber agent and animated fictional security signals.">
+    <source media="(prefers-color-scheme: dark)" srcset="./portrait/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portrait/light.svg">
+    <img src="./portrait/dark.svg" width="100%" alt="Muhammad Umair — BSIT student and developer, cybersecurity, AI, web development and SEO. An ASCII portrait from the supplied photo and animated fictional security signals.">
   </picture>
 </p>
 
