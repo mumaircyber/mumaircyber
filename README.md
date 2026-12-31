@@ -1,66 +1,47 @@
 <p align="center">
-  <img src="./personal-neon/hero.svg" width="100%" alt="Muhammad Umair | Personal developer portfolio | Cybersecurity, AI and web development">
+  <img src="./cyber-profile/hero.svg" width="100%" alt="Muhammad Umair — personal cybersecurity, AI and web development portfolio. Cinematic AI security illustration.">
 </p>
 
-### Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/mumair-cyber-expert/"><img src="./personal-neon/linkedin.svg" alt="LinkedIn" height="29"></a>
-  <a href="https://tryhackme.com/p/shadowattackers"><img src="./personal-neon/tryhackme.svg" alt="TryHackMe" height="29"></a>
-  <a href="https://medium.com/@shadowattackers"><img src="./personal-neon/medium.svg" alt="Medium" height="29"></a>
-  <a href="https://github.com/mumaircyber?tab=repositories"><img src="./personal-neon/repos.svg" alt="GitHub repositories" height="29"></a>
-  <a href="mailto:mumaircyber@gmail.com"><img src="./personal-neon/email.svg" alt="Email" height="29"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mumair-cyber-expert/"><img src="./cyber-profile/linkedin.svg" height="30" alt="LinkedIn"></a>
+  <a href="https://tryhackme.com/p/shadowattackers"><img src="./cyber-profile/tryhackme.svg" height="30" alt="TryHackMe"></a>
+  <a href="https://medium.com/@shadowattackers"><img src="./cyber-profile/medium.svg" height="30" alt="Medium"></a>
+  <a href="https://github.com/mumaircyber?tab=repositories"><img src="./cyber-profile/repos.svg" height="30" alt="GitHub repositories"></a>
+  <a href="mailto:mumaircyber@gmail.com"><img src="./cyber-profile/email.svg" height="30" alt="Email"></a>
 </p>
 
-### About me
+## About
 
-<img align="right" src="./personal-neon/avatar.svg" width="185" alt="Animated original developer illustration with a laptop">
+<p align="center"><img src="./cyber-profile/terminal.svg" width="100%" alt="Muhammad Umair, BS IT at Virtual University, Multan, Pakistan; web development and SEO experience, with cybersecurity and AI interests."></p>
 
-Hi! I'm **Muhammad Umair**, a BS Information Technology student at the Virtual University of Pakistan.
+I'm Muhammad Umair, an IT student and developer with practical experience in WordPress development and technical SEO. I explore cybersecurity, security operations, network security and artificial intelligence, and build software that makes evidence and automated results easier to inspect.
 
-- 🛡️ Exploring cybersecurity, network security and security operations.
-- 💻 Experienced in WordPress development and technical SEO.
-- 🧠 Learning AI, computer vision and practical software development.
-- 🔍 Building projects with transparent results and human review.
-- 🧪 Practicing cybersecurity in authorized labs and CTF environments.
-- 📍 Multan, Pakistan.
+## Technical toolkit
 
-<br clear="right">
+<p align="center"><img src="./cyber-profile/toolkit.svg" width="100%" alt="WordPress, Shopify, PHP, JavaScript, HTML, CSS, MySQL; Linux, Wireshark, network security, CTF practice; Python, Node.js, OpenCV, YOLO, Express and SQLite."></p>
 
-### My focus
+## Selected projects
 
-| 🛡️ Cybersecurity | 💻 Web Development | 🤖 AI & Software |
+| Project | Description | Current stage |
 | :-- | :-- | :-- |
-| Network security | WordPress & Shopify | Python |
-| Linux & Wireshark | PHP & JavaScript | Node.js & Express |
-| Security operations | HTML & CSS | OpenCV & YOLO |
-| Ethical hacking labs | MySQL & technical SEO | Data and automation |
-
-### What I'm building
-
-| Project | Purpose | Current stage |
-| :-- | :-- | :-- |
-| **Tahafuz AI** | Scam analysis of messages, links, screenshots and QR codes. | Functional prototype |
-| **RaahBin AI** | Road damage labeling and preparing training data. | In development |
-| **Nigehbaan AI** | Review helmet alerts and proposed plate readings. | Evaluation build |
+| **Tahafuz AI** | Investigate suspicious messages, URLs, screenshots and QR codes. | Functional prototype |
+| **RaahBin AI** | Inspect crack and pothole annotations and prepare training data. | In development |
+| **Nigehbaan AI** | Review helmet alerts and proposed number-plate readings in recorded footage. | Evaluation build |
 | **Vanta Studio** | Review portrait effects on authorized video footage. | In development |
 
-**Public repository:** [CTF Challenges · Boolean](https://github.com/mumaircyber/ctf-challenges-boolean)
+**Public work:** [CTF Challenges · Boolean](https://github.com/mumaircyber/ctf-challenges-boolean)
 
-### Experience & learning
+## Experience and learning
 
-- **WordPress Developer** · SE Software Technologies
-- **SEO Specialist** · Alhuda I.T. Institute
-- Selected training: Cisco Cybersecurity Essentials, CCNA Introduction to Networks coursework, NCERT Junior Cyber Defender, and NAVTTC Cybersecurity Training.
+- **WordPress Developer** — SE Software Technologies
+- **SEO Specialist** — Alhuda I.T. Institute
+- **Education** — BS Information Technology, Virtual University of Pakistan
+- **Selected training** — Cybersecurity Essentials (Cisco Networking Academy), CCNA: Introduction to Networks coursework, Junior Cyber Defender (National CERT), NAVTTC cybersecurity training.
 
-### GitHub stats
+## GitHub activity
 
-<p align="center">
-  <img src="./personal-neon/stats.svg" width="100%" alt="Public GitHub snapshot as of December 31, 2026: two public repositories, zero followers, two following, one starred repository.">
-</p>
+<p align="center"><img src="./cyber-profile/stats.svg" width="100%" alt="Public GitHub snapshot, December 31 2026: two public repositories, zero followers, two following, one starred repository."></p>
 
-[Live contributions and activity](https://github.com/mumaircyber#user-activity-overview) · [Explore my repositories](https://github.com/mumaircyber?tab=repositories)
+The live GitHub contribution calendar below shows my actual activity.
 
-<p align="center">
-  <img src="./personal-neon/footer.svg" width="100%" alt="Keep learning. Keep building.">
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/mumair-cyber-expert/">Connect professionally</a> · <a href="https://github.com/mumaircyber?tab=repositories">View my repositories</a></p>
