@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase/light.svg">
-    <img src="./skill-showcase/dark.svg" width="100%" alt="Muhammad Umair's animated skill showcase: cybersecurity, security operations, networks, authorized ethical hacking labs, digital forensics, AI and computer vision, WordPress, web development, e-commerce, SEO, Python and automation, databases and APIs, and cloud security learning.">
+    <source media="(prefers-color-scheme: dark)" srcset="./showcase-intro/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./showcase-intro/light.svg">
+    <img src="./showcase-intro/dark.svg" width="100%" alt="Muhammad Umair — a 30-second personal introduction followed by 13 independently animated 14-second skill banners, covering cybersecurity, AI and web development.">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
   <a href="mailto:mumaircyber@gmail.com"><strong>Email</strong></a>
 </p>
 
-I'm Muhammad Umair, a BS IT student at Virtual University with WordPress development and technical SEO experience, exploring cybersecurity and applied AI.
+I'm Muhammad Umair, a BS IT student at Virtual University with WordPress development and technical SEO experience. I explore cybersecurity, security operations and applied AI through projects and authorized labs.
 
 <details>
 <summary>Selected personal projects and current stages</summary>
