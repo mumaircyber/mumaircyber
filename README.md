@@ -1,41 +1,55 @@
-<img src="./umair-3d.gif" width="100%" alt="Muhammad Umair, founder of UM Technology. Cybersecurity, AI and web development.">
+<p align="center">
+  <img src="./portfolio-dashboard/hero.svg" width="100%" alt="Muhammad Umair — founder of UM Technology, developer and cybersecurity learner. Innovate. Automate. Secure.">
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mumair-cyber-expert/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
   <a href="https://tryhackme.com/p/shadowattackers"><strong>TryHackMe</strong></a> &nbsp; · &nbsp;
   <a href="https://medium.com/@shadowattackers"><strong>Medium</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/mumaircyber?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
   <a href="mailto:mumaircyber@gmail.com"><strong>Email</strong></a>
 </p>
 
-I'm **Umair**, a developer in Multan, Pakistan. I build WordPress sites and AI tools at **UM Technology** while studying Information Technology at the Virtual University of Pakistan.
+<p align="center">
+  <img src="./portfolio-dashboard/about.svg" width="100%" alt="About me: BSIT student at Virtual University, with WordPress and technical SEO experience. Four featured projects, three focus areas, two experience entries and one featured public lab.">
+</p>
 
-One question behind my work is how to make an AI result easy to check. If a tool flags a link or marks a crack in a road, I want the person using it to see the evidence and correct a mistake.
+I'm **Muhammad Umair**, a developer based in Multan, Pakistan, and founder of **UM Technology**. I build and study software at the intersection of web development, cybersecurity and AI. I care about evidence that people can inspect and correct, not just automated results.
 
-## What I'm building
+<p align="center">
+  <img src="./portfolio-dashboard/projects.svg" width="100%" alt="Selected projects: Tahafuz AI (functional prototype), RaahBin AI (in development), Nigehbaan AI (evaluation build), Vanta Studio (in development).">
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="100"><img src="./tahafuz.gif" width="80" alt=""></td>
-    <td><strong>Tahafuz AI</strong> · Scam investigation<br>Paste a suspicious link or upload a screenshot. The prototype reads text and QR codes, then explains the warning signs behind its risk score.</td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><img src="./raahbin.gif" width="80" alt=""></td>
-    <td><strong>RaahBin AI</strong> · Road damage labeling<br>Review proposed labels for cracks and potholes, correct misplaced boxes and export the approved images for model training.</td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><img src="./nigehbaan.gif" width="80" alt=""></td>
-    <td><strong>Nigehbaan AI</strong> · Traffic video review<br>Compare frames of the same vehicle to check a helmet alert or a suggested plate reading against the original footage.</td>
-  </tr>
-  <tr>
-    <td align="center" width="100"><img src="./vanta.gif" width="80" alt=""></td>
-    <td><strong>Vanta Studio</strong> · Video editing<br>Preview face effects alongside the original video to spot changes during speech and head turns. I use footage cleared for editing.</td>
-  </tr>
-</table>
+<details>
+<summary><strong>Project details and current status</strong></summary>
 
-## Tools and practice
+| Project | Purpose | Status |
+| :-- | :-- | :-- |
+| **Tahafuz AI** | Scam analysis of links, messages, screenshots and QR codes; explain risk signals. | Functional prototype |
+| **RaahBin AI** | Inspect proposed road-damage labels and prepare verified data for model training. | In development |
+| **Nigehbaan AI** | Help reviewers assess alerts and proposed plate readings from recorded traffic footage. | Evaluation build |
+| **Vanta Studio** | Preview and review portrait effects on authorized video. | In development |
 
-- **Web development** · WordPress, Shopify, PHP, JavaScript, HTML and CSS.
-- **Scam investigation** · Node.js, Express, SQLite, Tesseract.js and jsQR in Tahafuz AI.
-- **Cybersecurity** · I practice in a local network lab and publish [CTF challenges](https://github.com/mumaircyber/ctf-challenges-boolean).
+</details>
 
-[Get in touch about a project](mailto:mumaircyber@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/).
+### Public work
+
+[**CTF Challenges · Boolean**](https://github.com/mumaircyber/ctf-challenges-boolean) — cybersecurity learning and challenge practice.
+
+[Browse my public repositories →](https://github.com/mumaircyber?tab=repositories)
+
+<p align="center">
+  <img src="./portfolio-dashboard/toolkit.svg" width="100%" alt="Toolkit: WordPress, Shopify, PHP, HTML, CSS, JavaScript, MySQL, Python, Node.js, Express, SQLite, OpenCV, YOLO, Linux, Wireshark, Nmap, Burp Suite, Git and GitHub.">
+</p>
+
+<p align="center">
+  <img src="./portfolio-dashboard/experience.svg" width="100%" alt="WordPress development at SE Software Technologies, SEO at Alhuda I.T. Institute; Cisco cybersecurity and networking coursework, NCERT Junior Cyber Defender, NAVTTC cybersecurity training.">
+</p>
+
+<p align="center">
+  <img src="./portfolio-dashboard/footer.svg" width="100%" alt="UM Technology — Innovate. Automate. Secure. Muhammad Umair, Multan, Pakistan.">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mumair-cyber-expert/"><strong>Let's connect on LinkedIn</strong></a> · <a href="mailto:mumaircyber@gmail.com">Project inquiries</a>
+</p>
