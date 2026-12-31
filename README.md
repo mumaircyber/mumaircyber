@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./radar-compact/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./radar-compact/light.svg">
-    <img src="./radar-compact/dark.svg" width="100%" alt="Muhammad Umair — a compact 30-second radar avatar introduction with glitch title, three rotating typed phrases and scrolling skills ticker, followed by 13 independently themed 14-second skill banners with distinct animated entrances and timelines, covering cybersecurity, AI and web development.">
+    <source media="(prefers-color-scheme: dark)" srcset="./radar-40/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./radar-40/light.svg">
+    <img src="./radar-40/dark.svg" width="100%" alt="Muhammad Umair — a compact 40-second radar avatar introduction with glitch title and four rotating education, experience, project and mission text sets and scrolling skills ticker, followed by 13 independently themed 14-second skill banners with distinct animated entrances and timelines, covering cybersecurity, AI and web development.">
   </picture>
 </p>
 
