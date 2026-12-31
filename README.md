@@ -11,4 +11,4 @@
 </p>
 
 **Personal projects:** Tahafuz AI (prototype) · RaahBin AI (in development) · Nigehbaan AI (evaluation) · Vanta Studio (in development).  
-**Public work:** [CTF Challenges · Boolean](https://github.com/mumaircyber/ctf-challenges-boolean)
+**Public work:** [View repositories](https://github.com/mumaircyber?tab=repositories)
