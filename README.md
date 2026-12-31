@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portrait/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portrait/light.svg">
-    <img src="./portrait/dark.svg" width="100%" alt="Muhammad Umair — BSIT student and developer, cybersecurity, AI, web development and SEO. An ASCII portrait from the supplied photo and animated fictional security signals.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase/light.svg">
+    <img src="./skill-showcase/dark.svg" width="100%" alt="Muhammad Umair's animated skill showcase: cybersecurity, security operations, networks, authorized ethical hacking labs, digital forensics, AI and computer vision, WordPress, web development, e-commerce, SEO, Python and automation, databases and APIs, and cloud security learning.">
   </picture>
 </p>
 
@@ -14,18 +14,14 @@
   <a href="mailto:mumaircyber@gmail.com"><strong>Email</strong></a>
 </p>
 
-I’m Muhammad Umair, a BS IT student at Virtual University with WordPress development and technical SEO experience. I’m exploring cybersecurity, security operations and applied AI through practical projects and authorized labs.
-
-**Experience:** SE Software Technologies (WordPress development) · Alhuda I.T. Institute (technical SEO).
-
-**Project stages:** Tahafuz AI — functional prototype · RaahBin AI — in development · Nigehbaan AI — evaluation build · Vanta Studio — in development.
+I'm Muhammad Umair, a BS IT student at Virtual University with WordPress development and technical SEO experience, exploring cybersecurity and applied AI.
 
 <details>
-<summary>Selected training and coursework</summary>
+<summary>Selected personal projects and current stages</summary>
 
-- Cisco Networking Academy — Cybersecurity Essentials
-- Cisco — CCNA: Introduction to Networks coursework
-- National CERT — Junior Cyber Defender
-- NAVTTC — Cybersecurity Training
+- Tahafuz AI — scam analysis functional prototype
+- RaahBin AI — road damage data preparation (in development)
+- Nigehbaan AI — traffic video review (evaluation build)
+- Vanta Studio — authorized video effects (in development)
 
 </details>
