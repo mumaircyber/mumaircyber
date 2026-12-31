@@ -33,12 +33,45 @@
   </picture>
 </div>
 
-<details>
-<summary>Selected personal projects and current stages</summary>
+## Featured Work
 
-- Tahafuz AI — scam analysis functional prototype
-- RaahBin AI — road damage data preparation (in development)
-- Nigehbaan AI — traffic video review (evaluation build)
-- Vanta Studio — authorized video effects (in development)
+Selected projects and professional experience, with real project descriptions, clear stages, and public evidence.
 
-</details>
+<div align="center">
+  <a href="./portfolio-proof/tahafuz-ai.md"><img src="./portfolio-proof/tahafuz-ai.svg" width="48%" alt="Tahafuz AI case study"></a>
+  <a href="./portfolio-proof/network-security-lab.md"><img src="./portfolio-proof/network-security-lab.svg" width="48%" alt="Network Security Lab case study"></a>
+</div>
+
+<div align="center">
+  <a href="./portfolio-proof/web-development.md"><img src="./portfolio-proof/web-development.svg" width="48%" alt="Web Development & SEO case study"></a>
+  <a href="./portfolio-proof/cosmo-vitals.md"><img src="./portfolio-proof/cosmo-vitals.svg" width="48%" alt="Cosmo Vitals case study"></a>
+</div>
+
+**Explore the public project links:** [Tahafuz AI on LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/) · [NASA Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [Cosmo Vitals application](https://support.mumair.site) · [Personal portfolio](https://muhammad-umair-3d-portfolio.pro-bo-9779.chatgpt.site/)
+
+### Additional projects
+
+| Project | Focus | Stage |
+| --- | --- | --- |
+| RaahBin AI | Road-damage detection and dataset preparation | In development |
+| Nigehbaan AI | Computer vision for traffic safety | Evaluation build |
+| Vanta Studio | Authorized video effects | In development |
+
+## Credentials & Achievements
+
+| Cybersecurity & cloud | Technical learning & milestones |
+| --- | --- |
+| ISC2 CC (completion reported; verification pending) | Cisco CCNA: Introduction to Networks |
+| NAVTTC CEH curriculum — Grade A+ | Cisco Programming Essentials in C++ |
+| National CERT Junior Cyber Defender | PVTC Level 3 Web Designing & Development |
+| Cisco Cybersecurity Essentials | Digital Pakistan Cybersecurity Hackathon — National Finals qualified |
+| Alkhidmat Advanced Cyber Security | Hackerverse DFIR CTF — 2,000/2,000, reported top 30 |
+| OPSWAT ICIP · Harvard CS50 cybersecurity | NASA Space Apps 2026 — Cosmo Vitals team project |
+
+[View full credentials, evidence and training →](./portfolio-proof/credentials.md)
+
+## CV & Contact
+
+**[Read my public CV](./portfolio-proof/cv.md)** · [Portfolio](https://muhammad-umair-3d-portfolio.pro-bo-9779.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/) · [TryHackMe](https://tryhackme.com/p/shadowattackers) · [Email me](mailto:mumaircyber@gmail.com)
+
+Based in Multan, Pakistan. Open to cybersecurity, security operations, web development and applied technology collaborations.
