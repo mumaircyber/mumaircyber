@@ -27,9 +27,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v8/skills-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v8/skills-light.svg">
-    <img src="./skill-showcase-v8/skills-dark.svg" width="100%" alt="Technical Skills — 23 animated slides prioritized from Cybersecurity, AWS and Cloud Computing, and Network Security, through SOC, ethical hacking, forensics, incident response, OSINT, Web Application Security, Linux, cryptography, CTF, Tahafuz AI, AI and computer vision, Python, databases, web development, WordPress, e-commerce, SEO and IT documentation. Justified skill paragraphs, consistent typography, six evidence points, field-colored triple gradients, differentiated entry motion, and two semantic icons per thirty-second slide.">
+    <source media="(prefers-color-scheme: dark)" srcset="./skill-showcase-v9/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./skill-showcase-v9/skills-light.svg">
+    <img src="./skill-showcase-v9/skills-dark.svg" width="100%" alt="Technical Skills — 23 animated slides prioritized from Cybersecurity, AWS and Cloud Computing, and Network Security, through SOC, ethical hacking, forensics, incident response, OSINT, Web Application Security, Linux, cryptography, CTF, Tahafuz AI, AI and computer vision, Python, databases, web development, WordPress, e-commerce, SEO and IT documentation. Justified skill paragraphs, consistent typography, six evidence points, subtle three-color background gradients, restored multicolor skill timeline, and two large dimensional animated visuals per thirty-second slide.">
   </picture>
 </div>
 
