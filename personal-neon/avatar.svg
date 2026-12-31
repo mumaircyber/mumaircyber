@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="282" viewBox="0 0 250 282" role="img"><title>Animated original developer illustration</title><defs>
+<radialGradient id="skin" cx=".32" cy=".24" r=".85"><stop stop-color="#FFE3C3"/><stop offset=".55" stop-color="#D9A27D"/><stop offset="1" stop-color="#946147"/></radialGradient>
+<linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#50424D"/><stop offset=".4" stop-color="#22232C"/><stop offset="1" stop-color="#111820"/></linearGradient>
+<linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6D53A9"/><stop offset=".5" stop-color="#33245B"/><stop offset="1" stop-color="#1A153C"/></linearGradient>
+<linearGradient id="laptop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C4D5F9"/><stop offset=".55" stop-color="#6F7DA9"/><stop offset="1" stop-color="#303D67"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7944FA" stop-opacity=".5"/><stop offset="1" stop-color="#7944FA" stop-opacity="0"/></radialGradient>
+<style>.body{animation:bob 4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}.dots{animation:pulse 2.8s infinite ease-in-out}.blink{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}@keyframes blink{0%,44%,50%,100%{transform:scaleY(1)}47%{transform:scaleY(.1)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+</defs><ellipse cx="125" cy="135" rx="120" ry="130" fill="url(#halo)"/><ellipse cx="126" cy="268" rx="77" ry="14" fill="#11152C" opacity=".65"/><g class="body">
+<!-- body and arms -->
+<path d="M72 145Q94 133 105 135H146Q172 140 187 163L184 222 69 221 61 171Q62 158 72 145Z" fill="url(#hood)" stroke="#8C77D7" stroke-width="1.5"/>
+<path d="M87 144Q82 167 125 189Q164 166 164 144L145 139H108Z" fill="#1E183D" opacity=".9"/><path d="M104 150L124 184 146 150" fill="none" stroke="#9275DA" stroke-width="2"/>
+<path d="M112 173l-6 30m32-30 5 30" fill="none" stroke="#BAADF0" stroke-width="2.5" stroke-linecap="round"/>
+<!-- neck ears head -->
+<path d="M107 124v24q18 15 37 0v-24Z" fill="#B87D5E"/>
+<ellipse cx="76" cy="89" rx="12" ry="18" fill="#C8896C"/><ellipse cx="175" cy="89" rx="12" ry="18" fill="#AC7259"/>
+<path d="M79 60Q78 27 126 26Q176 27 174 68L169 107Q163 135 140 144Q124 149 108 142Q84 132 79 104Z" fill="url(#skin)" stroke="#995E46" stroke-width="1.2"/>
+<!-- beard shape -->
+<path d="M80 99Q85 111 93 113Q96 124 110 129Q124 134 141 129Q154 125 159 113Q167 108 171 99L167 119Q154 142 130 145Q101 144 88 125Z" fill="#31292C"/>
+<path d="M102 117Q113 111 124 116Q135 110 148 117Q138 121 125 120Q112 121 102 117Z" fill="#47312E"/>
+<path d="M117 124Q125 127 134 124" fill="none" stroke="#E0A58A" stroke-width="1.6" stroke-linecap="round"/>
+<!-- hair silhouette with sheen -->
+<path d="M77 77Q62 53 76 36Q88 22 104 22Q118 9 142 22Q164 14 175 34Q188 48 174 74L165 53Q145 59 126 43Q105 64 83 59Z" fill="url(#hair)"/>
+<path d="M83 40Q105 23 125 37Q146 48 164 34" stroke="#766273" stroke-width="3" fill="none" opacity=".36" stroke-linecap="round"/>
+<!-- face -->
+<path d="M91 76Q102 69 113 76M137 76Q149 69 159 77" stroke="#49352F" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g class="blink"><ellipse cx="103" cy="87" rx="9.5" ry="6.5" fill="#FAF1E8"/><ellipse cx="148" cy="87" rx="9.5" ry="6.5" fill="#FAF1E8"/><circle cx="104" cy="87" r="4.7" fill="#382D29"/><circle cx="148" cy="87" r="4.7" fill="#382D29"/><circle cx="102.8" cy="85" r="1.3" fill="white"/><circle cx="146.8" cy="85" r="1.3" fill="white"/></g>
+<path d="M124 85Q116 101 125 103q6 1 8-4" fill="none" stroke="#A5684C" stroke-width="2.3" stroke-linecap="round"/>
+<!-- laptop and hands -->
+<path d="M62 174q-11 10 0 38l23 18 15-18-23-14-1-20M187 174q11 10 0 38l-23 18-15-18 23-14 1-20" fill="url(#hood)" stroke="#6E56B2" stroke-width="2"/>
+<ellipse cx="88" cy="217" rx="15" ry="8" fill="#E3AD84"/><ellipse cx="165" cy="217" rx="15" ry="8" fill="#C68C6A"/>
+<path d="M66 195h119l13 57H52Z" fill="url(#laptop)" stroke="#D5E5FF" stroke-width="1.3"/><path d="M52 252H198L185 259H66Z" fill="#222D4F"/><rect x="107" y="218" width="39" height="20" rx="7" fill="#283655" opacity=".75"/>
+<path d="M116 227l5-4m-5 4 5 4m18-8 5 4-5 4m-12 3 5-13" stroke="#9EDCFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="dots" fill="#C3A2FF"><circle cx="28" cy="65" r="3"/><circle cx="219" cy="104" r="4"/><path d="M214 28h14m-7-7v14M33 198h12m-6-6v12" stroke="#A6E7FF" stroke-width="1.7"/></g></svg>
