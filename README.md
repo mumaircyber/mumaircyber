@@ -38,9 +38,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v3/heading-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v3/heading-light.svg">
-    <img src="./portfolio-proof-v3/heading-dark.svg" width="100%" alt="Featured Projects — selected work">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v6/heading-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v6/heading-light.svg">
+    <img src="./portfolio-proof-v6/heading-dark.svg" width="100%" alt="Featured Projects — selected work">
   </picture>
 </div>
 
@@ -70,8 +70,16 @@
   </picture></a>
 </div>
 
+<div align="center">
+  <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/vanta-studio.md" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v5/vanta-studio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v5/vanta-studio-light.svg">
+    <img src="./portfolio-proof-v5/vanta-studio-dark.svg" width="49%" alt="Vanta Studio — local media workspace with tracking, privacy effects and media review">
+  </picture></a>
+</div>
+
 <p align="center">
-  <strong>Live project galleries:</strong> <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/">Cosmo Vitals · 28 screens</a>
+  <strong>Live project galleries:</strong> <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/">Cosmo Vitals · 28 screens</a> &nbsp; | &nbsp; <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/">Vanta Studio · 8 visuals</a>
 </p>
 
 ## Credentials & Achievements
