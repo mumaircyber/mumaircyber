@@ -83,6 +83,10 @@
   </picture></a>
 </div>
 
+<p align="center">
+  <strong>Live project galleries:</strong> <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/">Cosmo Vitals · 28 screens</a> &nbsp; | &nbsp; <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/">Vanta Studio · 8 visuals</a> &nbsp; | &nbsp; <a href="https://umair-raahbin-ai-showcase.pro-bo-9779.chatgpt.site/">RaahBin AI · 16 screens</a>
+</p>
+
 <div align="center">
   <a href="./portfolio-proof/credentials.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/credentials-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/credentials-v2-light.svg"><img src="./portfolio-projects-v11/credentials-v2-dark.svg" width="100%" alt="Credentials &amp; Achievements. ISC2 Certified in Cybersecurity (CC) — Completion reported · verification pending; NAVTTC Cyber Security — CEH curriculum · Grade A+; National CERT Junior Cyber Defender — Cyber defense; Cisco Cybersecurity Essentials — Networking Academy coursework; Alkhidmat Advanced Cyber Security — Professional training; Cisco CCNA: Introduction to Networks — Networking coursework; Cisco Programming Essentials in C++ — Programming coursework; PVTC Level 3 Web Design &amp; Development — Technical training; OPSWAT ICIP — Critical infrastructure protection; Harvard CS50 Cybersecurity — Coursework; Digital Pakistan Hackathon — National Finals qualification reported; Hackerverse DFIR CTF — 2,000/2,000 · global top 30 reported; NASA Space Apps 2026 — Cosmo Vitals team project."></picture></a>
 </div>
