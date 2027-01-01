@@ -83,34 +83,25 @@
   </picture></a>
 </div>
 
-## Live Project Galleries
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/gallery-heading-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/gallery-heading-v2-light.svg"><img src="./portfolio-projects-v11/gallery-heading-v2-dark.svg" width="100%" alt="Live Project Galleries — Explore the work"></picture>
+</div>
 
-<p align="center">
-  <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-tahafuz-ai.svg" width="24%" alt="Tahafuz AI — open live project gallery"></a>
-  <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-cosmo-vitals.svg" width="24%" alt="Cosmo Vitals — open live project gallery"></a>
-  <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-vanta-studio.svg" width="24%" alt="Vanta Studio — open live project gallery"></a>
-  <a href="https://umair-raahbin-ai-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-raahbin-ai.svg" width="24%" alt="RaahBin AI — open live project gallery"></a>
-</p>
+<div align="center">
+  <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/gallery-v2-tahafuz-ai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/gallery-v2-tahafuz-ai-light.svg"><img src="./portfolio-projects-v11/gallery-v2-tahafuz-ai-dark.svg" width="49%" alt="Tahafuz AI — live showcase"></picture></a>
+  <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/gallery-v2-cosmo-vitals-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/gallery-v2-cosmo-vitals-light.svg"><img src="./portfolio-projects-v11/gallery-v2-cosmo-vitals-dark.svg" width="49%" alt="Cosmo Vitals — live showcase"></picture></a>
+</div>
 
-## Credentials & Achievements
+<div align="center">
+  <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/gallery-v2-vanta-studio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/gallery-v2-vanta-studio-light.svg"><img src="./portfolio-projects-v11/gallery-v2-vanta-studio-dark.svg" width="49%" alt="Vanta Studio — live showcase"></picture></a>
+  <a href="https://umair-raahbin-ai-showcase.pro-bo-9779.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/gallery-v2-raahbin-ai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/gallery-v2-raahbin-ai-light.svg"><img src="./portfolio-projects-v11/gallery-v2-raahbin-ai-dark.svg" width="49%" alt="RaahBin AI — live showcase"></picture></a>
+</div>
 
-| Cybersecurity & professional training | Technical learning & engineering |
-| --- | --- |
-| **ISC2 Certified in Cybersecurity (CC)** · completion reported; verification pending | **Cisco CCNA: Introduction to Networks** |
-| **NAVTTC Cyber Security (CEH curriculum)** · Grade A+ | **Cisco Programming Essentials in C++** |
-| **National CERT Junior Cyber Defender** | **PVTC Level 3 Web Designing & Development** |
-| **Cisco Cybersecurity Essentials** | **OPSWAT ICIP** |
-| **Alkhidmat Advanced Cyber Security** | **Harvard CS50 Cybersecurity** · coursework |
+<div align="center">
+  <a href="./portfolio-proof/credentials.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/credentials-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/credentials-v2-light.svg"><img src="./portfolio-projects-v11/credentials-v2-dark.svg" width="100%" alt="Credentials &amp; Achievements. ISC2 Certified in Cybersecurity (CC) — Completion reported · verification pending; NAVTTC Cyber Security — CEH curriculum · Grade A+; National CERT Junior Cyber Defender — Cyber defense; Cisco Cybersecurity Essentials — Networking Academy coursework; Alkhidmat Advanced Cyber Security — Professional training; Cisco CCNA: Introduction to Networks — Networking coursework; Cisco Programming Essentials in C++ — Programming coursework; PVTC Level 3 Web Design &amp; Development — Technical training; OPSWAT ICIP — Critical infrastructure protection; Harvard CS50 Cybersecurity — Coursework; Digital Pakistan Hackathon — National Finals qualification reported; Hackerverse DFIR CTF — 2,000/2,000 · global top 30 reported; NASA Space Apps 2026 — Cosmo Vitals team project."></picture></a>
+</div>
 
-### Competitions & project milestones
-
-| Achievement | Highlight |
-| --- | --- |
-| Digital Pakistan Cybersecurity Hackathon | National Finals qualification reported |
-| Hackerverse DFIR CTF | **2,000/2,000** · global top 30 reported |
-| NASA Space Apps 2026 | **Cosmo Vitals** team project |
-
-[View full credentials, evidence and training →](./portfolio-proof/credentials.md)
+<p align="center"><a href="./portfolio-proof/credentials.md"><strong>View full credentials, evidence and training →</strong></a></p>
 
 ## CV & Contact
 
