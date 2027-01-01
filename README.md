@@ -38,43 +38,43 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v10/heading-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v10/heading-light.svg">
-    <img src="./portfolio-projects-v10/heading-dark.svg" width="100%" alt="Featured Projects — selected work">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/heading-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/heading-light.svg">
+    <img src="./portfolio-projects-v11/heading-dark.svg" width="100%" alt="Projects — practical engineering portfolio">
   </picture>
 </div>
 
 <div align="center">
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/tahafuz-ai.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v10/tahafuz-ai-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v10/tahafuz-ai-light.svg">
-    <img src="./portfolio-projects-v10/tahafuz-ai-dark.svg" width="49%" alt="Tahafuz AI — 10-second rotating project visuals; Node.js, Express, SQLite, JavaScript, Tesseract OCR, QR decoding">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/tahafuz-ai-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/tahafuz-ai-light.svg">
+    <img src="./portfolio-projects-v11/tahafuz-ai-dark.svg" width="49%" alt="Tahafuz AI — 10-second rotating project visuals; Node.js, Express, SQLite, JavaScript, Tesseract OCR, QR decoding, HTML, CSS, jsQR, ZXing">
   </picture></a>
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/cosmo-vitals.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v10/cosmo-vitals-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v10/cosmo-vitals-light.svg">
-    <img src="./portfolio-projects-v10/cosmo-vitals-dark.svg" width="49%" alt="Cosmo Vitals — 10-second rotating project visuals; React, TypeScript, Recharts, Vite, Tailwind CSS, HTML">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/cosmo-vitals-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/cosmo-vitals-light.svg">
+    <img src="./portfolio-projects-v11/cosmo-vitals-dark.svg" width="49%" alt="Cosmo Vitals — 10-second rotating project visuals; React, TypeScript, Recharts, Vite, Tailwind CSS, HTML, TanStack Start, Vitest, browser storage">
   </picture></a>
 </div>
 
 <div align="center">
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/vanta-studio.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v10/vanta-studio-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v10/vanta-studio-light.svg">
-    <img src="./portfolio-projects-v10/vanta-studio-dark.svg" width="49%" alt="Vanta Studio — 10-second rotating project visuals; JavaScript, Go, MediaPipe, WebGL, WebAssembly, WebCodecs, Mediabunny">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/vanta-studio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/vanta-studio-light.svg">
+    <img src="./portfolio-projects-v11/vanta-studio-dark.svg" width="49%" alt="Vanta Studio — 10-second rotating project visuals; JavaScript, Go, MediaPipe, WebGL, WebAssembly, WebCodecs, Mediabunny, HTML, CSS, Python (development tooling)">
   </picture></a>
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/network-security-lab.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v10/network-security-lab-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v10/network-security-lab-light.svg">
-    <img src="./portfolio-projects-v10/network-security-lab-dark.svg" width="49%" alt="Network Security Lab — 10-second rotating project visuals; Kali Linux, Nmap, Wireshark, VMware, Metasploit, Gobuster">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/network-security-lab-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/network-security-lab-light.svg">
+    <img src="./portfolio-projects-v11/network-security-lab-dark.svg" width="49%" alt="Network Security Lab — 10-second rotating project visuals; Kali Linux, Nmap, Wireshark, VMware, Metasploit, Gobuster">
   </picture></a>
 </div>
 
 <div align="center">
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/web-development.md"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v10/web-development-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v10/web-development-light.svg">
-    <img src="./portfolio-projects-v10/web-development-dark.svg" width="49%" alt="Web Development &amp; SEO — 10-second rotating project visuals; WordPress, Shopify, HTML, CSS, JavaScript, PHP, MySQL">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/web-development-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/web-development-light.svg">
+    <img src="./portfolio-projects-v11/web-development-dark.svg" width="49%" alt="Web Development &amp; SEO — 10-second rotating project visuals; WordPress, Shopify, HTML, CSS, JavaScript, PHP, MySQL, Technical SEO">
   </picture></a>
 </div>
 
