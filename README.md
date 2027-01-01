@@ -71,7 +71,7 @@
 </div>
 
 <p align="center">
-  <strong>Live project galleries:</strong> <a href="https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html">Cosmo Vitals · 28 screens</a>
+  <strong>Live project galleries:</strong> <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/">Cosmo Vitals · 28 screens</a>
 </p>
 
 ## Credentials & Achievements

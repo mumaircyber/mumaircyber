@@ -2,9 +2,9 @@
 
 **Muhammad Umair · Personal cybersecurity and applied AI project**
 
-[![Real Tahafuz AI investigation interface](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/cover.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html)
+[![Real Tahafuz AI investigation interface](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/cover.jpg)](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)
 
-**[Open the interactive project gallery — 50 real screenshots](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html)** · [GitHub profile](../README.md) · [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/)
+**[Open the interactive project gallery — 50 real screenshots](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)** · [GitHub profile](../README.md) · [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/)
 
 ## The problem I set out to solve
 
@@ -39,7 +39,7 @@ The fictional prize notice produced a score of **75/100** and three warnings (OT
 
 | Local report | Visual investigation |
 | --- | --- |
-| [![Risk report](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/Screenshots/12-investigation-result.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html) | [![Investigation graph](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/Screenshots/25-graph.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html) |
+| [![Risk report](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/Screenshots/12-investigation-result.jpg)](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/) | [![Investigation graph](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/Screenshots/25-graph.jpg)](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/) |
 
 ## Technical implementation
 
@@ -55,6 +55,6 @@ I keep the application source, keys, private configuration and user data outside
 
 The local walkthrough demonstrated message analysis, OCR, QR recovery and the report screens. Cloud AI, live URL sandbox, outgoing email and remote sharing were not verified in that run. Some compact report views were captured at tablet width because smaller-screen navigation still needs refinement. No independently measured accuracy or public production availability is claimed.
 
-**[Browse all 50 screens with category filters, search and zoom](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html)**
+**[Browse all 50 screens with category filters, search and zoom](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)**
 
 [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/) · [Contact](mailto:mumaircyber@gmail.com) · [All projects](../README.md)

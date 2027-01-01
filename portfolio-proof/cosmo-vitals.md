@@ -2,9 +2,9 @@
 
 **NASA Space Apps Challenge 2026 · Collaborative hackathon project · Muhammad Umair & Urwa Usman**
 
-[![Real Cosmo Vitals dashboard](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/cover.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html)
+[![Real Cosmo Vitals dashboard](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/cover.jpg)](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)
 
-**[Open the interactive project gallery — 28 real screenshots](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html)** · [Official Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [GitHub profile](../README.md)
+**[Open the interactive project gallery — 28 real screenshots](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)** · [Official Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [GitHub profile](../README.md)
 
 ## The challenge
 
@@ -33,7 +33,7 @@ The dashboard groups the five wellbeing areas into a single health shape, suppor
 
 | Daily health check-in | Body map |
 | --- | --- |
-| [![Check-in screen](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/Screenshots/04-check-in.png)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html) | [![Front body map](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/Screenshots/07-body-map.png)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html) |
+| [![Check-in screen](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/Screenshots/04-check-in.png)](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/) | [![Front body map](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/Screenshots/07-body-map.png)](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/) |
 
 ## Technical implementation
 
@@ -49,7 +49,7 @@ The January 1, 2027 portfolio run captured all 28 views using a fictional crew m
 
 Cosmo Vitals is a hackathon prototype, not a medical device or a validated diagnosis system. Sample scores illustrate the interface, not any person's actual health. Source code remains private and any public source release would require review of team ownership and dependencies.
 
-**[Browse all 28 screenshots with search, category filters and zoom](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html)**
+**[Browse all 28 screenshots with search, category filters and zoom](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)**
 
 - [NASA Space Apps team entry](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project)
 - [Application URL published by the team](https://support.mumair.site)
