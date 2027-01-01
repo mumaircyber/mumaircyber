@@ -1,18 +1,45 @@
-# Tahafuz AI — Scam Investigation Console
+# Tahafuz AI | Scam Investigation Console
 
-**Muhammad Umair · Personal cybersecurity and applied AI project**
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../portfolio-case-v10/tahafuz-ai-hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../portfolio-case-v10/tahafuz-ai-hero-light.svg">
+    <img src="../portfolio-case-v10/tahafuz-ai-hero-dark.svg" width="100%" alt="Tahafuz AI project case study">
+  </picture>
+</div>
 
-[![Real Tahafuz AI investigation interface](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/cover.jpg)](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)
+<p align="center"><strong>Muhammad Umair · Personal cybersecurity and applied AI project</strong></p>
 
-**[Open the interactive project gallery — 50 real screenshots](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)** · [GitHub profile](../README.md) · [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/)
+<div align="center">
+  <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/"><img alt="View interactive project gallery" src="../portfolio-case-v10/cta-primary.svg" width="200"></a>
+  <a href="#technical-implementation"><img alt="Read complete technical implementation" src="../portfolio-case-v10/cta-secondary.svg" width="200"></a>
+  <a href="../README.md"><img alt="Back to portfolio" src="../portfolio-case-v10/cta-back.svg" width="200"></a>
+</div>
 
-## Project artwork
+## Project at a glance
 
-[<img src="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/concept-art.jpg" width="300" alt="tahafuz-ai concept artwork">](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)
+A unified investigation console for suspicious messages, URLs, screenshots and QR codes. The experience organizes evidence and risk indicators into understandable reports and practical safety guidance.
 
-UM Technology concept artwork for Muhammad Umair’s personal project. The illustration is distinct from the actual application captures.
+| Project area | Details |
+| --- | --- |
+| Contribution | Product concept, investigation interface, rule-based local analysis, reporting and evidence workflow. |
+| Technologies | Node.js · Express · SQLite · JavaScript · OCR · QR |
+| Scope & evidence | Functional prototype; local sample data and offline evidence. Cloud AI and live URL sandbox not verified in captured run. |
 
-[View the interactive showcase and detailed testing scope](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/#validation)
+## Visual walkthrough
+
+The images below show the published project assets. Full-size originals, context and additional views are available in the interactive gallery.
+
+| Visual preview | Visual preview |
+| :---: | :---: |
+| [<img src="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/Screenshots/01-landing.jpg" width="400" alt="Unified investigation home">](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/) | [<img src="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/Screenshots/12-investigation-result.jpg" width="400" alt="Risk report and evidence">](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/) |
+| **Unified investigation home** | **Risk report and evidence** |
+| [<img src="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/Screenshots/25-graph.jpg" width="400" alt="Interactive investigation graph">](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/) | [<img src="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/Screenshots/06-qr.jpg" width="400" alt="QR investigation workflow">](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/) |
+| **Interactive investigation graph** | **QR investigation workflow** |
+
+**[View interactive project gallery →](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)** · [Read complete technical implementation](#technical-implementation)
+
+---
 
 ## The problem I set out to solve
 
@@ -66,3 +93,8 @@ The local walkthrough demonstrated message analysis, OCR, QR recovery and the re
 **[Browse all 50 screens with category filters, search and zoom](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)**
 
 [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/) · [Contact](mailto:mumaircyber@gmail.com) · [All projects](../README.md)
+
+
+---
+
+[← Return to Muhammad Umair's profile and Featured Projects](../README.md)

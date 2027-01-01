@@ -1,18 +1,45 @@
-# Cosmo Vitals — Crew Health Monitoring
+# Cosmo Vitals | Crew Health Monitoring
 
-**NASA Space Apps Challenge 2026 · Collaborative hackathon project · Muhammad Umair & Urwa Usman**
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../portfolio-case-v10/cosmo-vitals-hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../portfolio-case-v10/cosmo-vitals-hero-light.svg">
+    <img src="../portfolio-case-v10/cosmo-vitals-hero-dark.svg" width="100%" alt="Cosmo Vitals project case study">
+  </picture>
+</div>
 
-[![Real Cosmo Vitals dashboard](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/cover.jpg)](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)
+<p align="center"><strong>NASA Space Apps Challenge 2026 · Team project · Muhammad Umair & Urwa Usman</strong></p>
 
-**[Open the interactive project gallery — 28 real screenshots](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)** · [Official Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [GitHub profile](../README.md)
+<div align="center">
+  <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/"><img alt="View interactive crew health gallery" src="../portfolio-case-v10/cta-primary.svg" width="200"></a>
+  <a href="https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project"><img alt="Official NASA Space Apps project" src="../portfolio-case-v10/cta-secondary.svg" width="200"></a>
+  <a href="../README.md"><img alt="Back to portfolio" src="../portfolio-case-v10/cta-back.svg" width="200"></a>
+</div>
 
-## Project artwork
+## Project at a glance
 
-[<img src="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/concept-art.jpg" width="300" alt="cosmo-vitals concept artwork">](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)
+A collaborative, responsive crew wellbeing prototype for daily check-ins, dashboard trends and interactive symptom logging, using fictional mission examples.
 
-UM Technology concept artwork. The company owner credit does not replace the collaborative project credit; Cosmo Vitals was created by the team.
+| Project area | Details |
+| --- | --- |
+| Contribution | Collaborative design and development of the crew health experience and dashboard. |
+| Technologies | React · TypeScript · Recharts · Vite · Tailwind CSS |
+| Scope & evidence | Hackathon prototype, local nominee; sample health readings and no clinical validation. |
 
-[View the interactive showcase and detailed testing scope](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/#validation)
+## Visual walkthrough
+
+The images below show the published project assets. Full-size originals, context and additional views are available in the interactive gallery.
+
+| Visual preview | Visual preview |
+| :---: | :---: |
+| [<img src="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/Screenshots/03-dashboard.png" width="400" alt="Crew dashboard">](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/) | [<img src="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/Screenshots/04-check-in.png" width="400" alt="Daily check-in">](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/) |
+| **Crew dashboard** | **Daily check-in** |
+| [<img src="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/Screenshots/07-body-map.png" width="400" alt="Interactive body map">](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/) | [<img src="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/Screenshots/16-weekly-report.png" width="400" alt="Weekly report">](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/) |
+| **Interactive body map** | **Weekly report** |
+
+**[View interactive crew health gallery →](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)** · [Official NASA Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project)
+
+---
 
 ## The challenge
 
@@ -64,3 +91,8 @@ Cosmo Vitals is a hackathon prototype, not a medical device or a validated diagn
 - [LinkedIn profile](https://www.linkedin.com/in/mumair-cyber-expert/)
 
 [Back to Featured Projects](../README.md)
+
+
+---
+
+[← Return to Muhammad Umair's profile and Featured Projects](../README.md)
