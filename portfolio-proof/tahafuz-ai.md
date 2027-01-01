@@ -6,6 +6,14 @@
 
 **[Open the interactive project gallery — 50 real screenshots](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)** · [GitHub profile](../README.md) · [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/)
 
+## Project artwork
+
+[<img src="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/concept-art.jpg" width="300" alt="tahafuz-ai concept artwork">](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/)
+
+UM Technology concept artwork for Muhammad Umair’s personal project. The illustration is distinct from the actual application captures.
+
+[View the interactive showcase and detailed testing scope](https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/#validation)
+
 ## The problem I set out to solve
 
 Online scams reach people in many forms: a message requesting an OTP, a fake prize notification, a payment link, a QR code, or a screenshot forwarded by a friend. It can be difficult for a nontechnical user to recognize warning signs, decide what is relevant, and know what to do next. Tahafuz AI brings those investigation formats into one console, organizes the evidence and presents a risk-oriented explanation in everyday language.

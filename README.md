@@ -46,27 +46,27 @@
 
 <div align="center">
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/tahafuz-ai.md" target="_blank" rel="noopener noreferrer"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v4/tahafuz-ai-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v4/tahafuz-ai-light.svg">
-    <img src="./portfolio-proof-v4/tahafuz-ai-dark.svg" width="49%" alt="Tahafuz AI — personal scam investigation project">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v5/tahafuz-ai-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v5/tahafuz-ai-light.svg">
+    <img src="./portfolio-proof-v5/tahafuz-ai-dark.svg" width="49%" alt="Tahafuz AI — personal scam investigation project">
   </picture></a>
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/network-security-lab.md" target="_blank" rel="noopener noreferrer"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v3/network-security-lab-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v3/network-security-lab-light.svg">
-    <img src="./portfolio-proof-v3/network-security-lab-dark.svg" width="49%" alt="Network Security Assessment — controlled lab work">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v5/network-security-lab-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v5/network-security-lab-light.svg">
+    <img src="./portfolio-proof-v5/network-security-lab-dark.svg" width="49%" alt="Network Security Assessment — controlled lab work">
   </picture></a>
 </div>
 
 <div align="center">
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/web-development.md" target="_blank" rel="noopener noreferrer"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v3/web-development-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v3/web-development-light.svg">
-    <img src="./portfolio-proof-v3/web-development-dark.svg" width="49%" alt="Web Development & SEO — professional client work">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v5/web-development-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v5/web-development-light.svg">
+    <img src="./portfolio-proof-v5/web-development-dark.svg" width="49%" alt="Web Development & SEO — professional client work">
   </picture></a>
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/cosmo-vitals.md" target="_blank" rel="noopener noreferrer"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v4/cosmo-vitals-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v4/cosmo-vitals-light.svg">
-    <img src="./portfolio-proof-v4/cosmo-vitals-dark.svg" width="49%" alt="Cosmo Vitals — NASA Space Apps team project">
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-proof-v5/cosmo-vitals-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-proof-v5/cosmo-vitals-light.svg">
+    <img src="./portfolio-proof-v5/cosmo-vitals-dark.svg" width="49%" alt="Cosmo Vitals — NASA Space Apps team project">
   </picture></a>
 </div>
 

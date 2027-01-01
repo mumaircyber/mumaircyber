@@ -6,6 +6,14 @@
 
 **[Open the interactive project gallery — 28 real screenshots](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)** · [Official Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [GitHub profile](../README.md)
 
+## Project artwork
+
+[<img src="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/concept-art.jpg" width="300" alt="cosmo-vitals concept artwork">](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/)
+
+UM Technology concept artwork. The company owner credit does not replace the collaborative project credit; Cosmo Vitals was created by the team.
+
+[View the interactive showcase and detailed testing scope](https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/#validation)
+
 ## The challenge
 
 Long-duration space missions put crews in demanding environments. Changes in sleep, stress, movement and other wellbeing indicators may be subtle. Cosmo Vitals explores a lightweight daily monitoring experience that makes changes easier to record and review, without presenting fictional readings as a medical diagnosis.
