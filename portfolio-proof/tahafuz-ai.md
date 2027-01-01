@@ -1,49 +1,60 @@
-# Tahafuz AI — Scam Investigation Platform
+# Tahafuz AI — Scam Investigation Console
 
-**Personal cybersecurity project | AI-assisted online safety**
+**Muhammad Umair · Personal cybersecurity and applied AI project**
 
-[← Portfolio profile](../README.md) · [Public LinkedIn project](https://www.linkedin.com/in/mumair-cyber-expert/) · [Personal portfolio](https://muhammad-umair-3d-portfolio.pro-bo-9779.chatgpt.site/)
+[![Real Tahafuz AI investigation interface](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/cover.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html)
 
-## Overview
+**[Open the interactive project gallery — 50 real screenshots](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html)** · [GitHub profile](../README.md) · [LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/)
 
-Online scams often arrive through ordinary messages, fake internship offers, suspicious payment links, QR codes and screenshots. These formats can be difficult to assess without checking multiple sources. I designed Tahafuz AI as a single investigation console that organizes evidence and explains warning signs in accessible language. Its purpose is to help users make safer decisions, not to guarantee that any message or website is safe.
+## The problem I set out to solve
 
-## My contribution
+Online scams reach people in many forms: a message requesting an OTP, a fake prize notification, a payment link, a QR code, or a screenshot forwarded by a friend. It can be difficult for a nontechnical user to recognize warning signs, decide what is relevant, and know what to do next. Tahafuz AI brings those investigation formats into one console, organizes the evidence and presents a risk-oriented explanation in everyday language.
 
-I designed the concept, investigation workflow and user-facing experience. My work combines cybersecurity knowledge with web development and applied AI to create a practical tool for everyday online safety. I focused on separating the available evidence from the risk assessment, keeping reports understandable, and supporting different types of inputs.
+I developed the concept, user-facing investigation workflow, reporting interface and local evidence-processing pipeline. My focus is on practical online safety: extracting information, separating signals from interpretation, and helping the user decide on a safer next step. A score alone does not establish whether a message is safe or fraudulent.
 
-## Main features
+## Explore the product
 
-| Area | What it does |
+| Feature | What the application shows or supports |
 | --- | --- |
-| Message analysis | Reviews suspicious text and highlights indicators such as urgency, impersonation or unusual requests. |
-| URL investigation | Examines available information about potentially suspicious links and presents relevant risk signals. |
-| QR-code review | Decodes QR content and routes link-like results into the investigation workflow. |
-| Image and screenshot review | Extracts readable text with OCR before analysis. |
-| AI-assisted assessment | Organizes warning signs and generates a risk-oriented explanation. |
-| Reports and history | Presents findings, risk indicators and next steps in a structured interface and supports reviewing saved cases. |
+| Message investigation | Text input, suspicious phrases, risk score, category and explanatory flags. |
+| Link investigation | A URL entry point and report interface designed to organize URL-related evidence. Live sandbox verification was not completed in the captured run. |
+| Screenshot review | Image preview and OCR using Tesseract.js, followed by a risk-oriented report. |
+| QR investigation | QR preview and decoding, with the recovered content carried into the investigation. |
+| Report and recommendations | Risk indicator, highlighted evidence, matched categories and readable next steps. |
+| Investigation graph | Six-stage visual flow; selectable nodes show supporting evidence and flags. |
+| Case history and report tools | Saved-case review, report lookup, export menus and local permission controls. |
+| Responsive and account interface | Desktop, mobile and tablet views, dark/light themes, sign-in and account recovery screens. |
 
-## Technology and workflow
+## Walkthrough from a real local run
 
-**Frontend:** HTML, CSS, JavaScript, responsive dashboard.  
-**Application layer:** Node.js, Express and local data storage (SQLite).  
-**Evidence extraction:** Tesseract.js OCR and jsQR / QR decoding.  
-**Analysis:** AI-assisted interpretation of extracted content and available indicators.
+The gallery preserves the application screens captured on January 1, 2027; the captures use an isolated demo account and fictional examples.
 
-`Submit → Extract → Analyze → Review evidence → Read recommendations`
+1. **Scan:** choose the message, link, image or QR tab; submit a fictional input.
+2. **Extract:** OCR reads the sample screenshot; the QR decoder recovers the test message.
+3. **Analyze:** the offline rules produce a score and matched indicators.
+4. **Inspect:** open the red flags and the investigation graph to see the evidence.
+5. **Review:** read the recommendations, return to the history, or inspect report-tool previews.
 
-The workflow separates the information a user supplies from the report they receive. External reputation or AI services depend on available provider data and cannot establish certainty.
+The fictional prize notice produced a score of **75/100** and three warnings (OTP request, urgency and lottery claim). A routine meeting reminder produced **0/100**. These are two sample outputs, not accuracy statistics or calibrated probabilities.
 
-## Security considerations
+| Local report | Visual investigation |
+| --- | --- |
+| [![Risk report](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/Screenshots/12-investigation-result.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html) | [![Investigation graph](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/Screenshots/25-graph.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html) |
 
-- Treat passwords, personal messages and account details as sensitive.
-- Review suspicious links using appropriate controlled tools; do not assume that a URL is harmless.
-- Keep service credentials on the server, outside public repositories.
-- Treat AI risk scores as decision support, not calibrated probabilities.
-- Review ambiguous findings and verify critical decisions independently.
+## Technical implementation
 
-## Availability and evidence
+- **Frontend:** HTML, CSS and JavaScript; responsive investigation console, report views and graph visualization.
+- **Server:** Node.js, Express; SQLite-backed local account and investigation history.
+- **Evidence extraction:** Tesseract.js OCR and QR decoding (browser-native and JavaScript fallback approaches).
+- **Analysis:** offline rule-based risk signals and an AI-assisted workflow designed to integrate provider data.
+- **Report flow:** input validation → evidence extraction → risk indicators → explanation → report and history.
 
-Tahafuz AI is a functional prototype. My public LinkedIn project describes the four main input types, OCR, QR analysis, scoring and reports. The complete source and private data are not public. A production deployment, independently measured accuracy and formal certification of the tool are not claimed. Contact me if you would like a demonstration or to discuss collaboration.
+## Responsible security and validation scope
 
-[View public project information](https://www.linkedin.com/in/mumair-cyber-expert/) · [Contact](mailto:mumaircyber@gmail.com)
+I keep the application source, keys, private configuration and user data outside the public portfolio. The published screenshots omit demo report identifiers and local sharing tokens. Results are advisory: independent verification through official channels is important, especially for sensitive requests or suspected fraud.
+
+The local walkthrough demonstrated message analysis, OCR, QR recovery and the report screens. Cloud AI, live URL sandbox, outgoing email and remote sharing were not verified in that run. Some compact report views were captured at tablet width because smaller-screen navigation still needs refinement. No independently measured accuracy or public production availability is claimed.
+
+**[Browse all 50 screens with category filters, search and zoom](https://umair-project-showcase.pro-bo-9779.chatgpt.site/tahafuz-ai/index.html)**
+
+[LinkedIn](https://www.linkedin.com/in/mumair-cyber-expert/) · [Contact](mailto:mumaircyber@gmail.com) · [All projects](../README.md)

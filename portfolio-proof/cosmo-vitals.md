@@ -1,49 +1,58 @@
 # Cosmo Vitals — Crew Health Monitoring
 
-**NASA Space Apps Challenge 2026 | Collaborative hackathon project, Multan**
+**NASA Space Apps Challenge 2026 · Collaborative hackathon project · Muhammad Umair & Urwa Usman**
 
-[← Portfolio profile](../README.md) · [Official project entry](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [Published application link](https://support.mumair.site)
+[![Real Cosmo Vitals dashboard](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/cover.jpg)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html)
 
-## Overview
+**[Open the interactive project gallery — 28 real screenshots](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html)** · [Official Space Apps project](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project) · [GitHub profile](../README.md)
 
-Long-duration space missions can make it difficult for astronauts to recognize gradual changes in their wellbeing. Cosmo Vitals is a team-built browser application that explores how crew members could record daily health information, understand trends and receive explanatory wellness alerts.
+## The challenge
 
-The project was created for the NASA Space Apps Challenge 2026 challenge focused on astronaut health monitoring. The team was listed as a local nominee, not a global winner.
+Long-duration space missions put crews in demanding environments. Changes in sleep, stress, movement and other wellbeing indicators may be subtle. Cosmo Vitals explores a lightweight daily monitoring experience that makes changes easier to record and review, without presenting fictional readings as a medical diagnosis.
 
-## Team contribution
+The project was created collaboratively for the 2026 NASA Space Apps Challenge. We designed a browser-based crew check-in and dashboard, using AI-assisted development to support implementation. The team's project entry was listed as a local nominee, not a global winner.
 
-I participated in the project with my teammate Urwa Usman. We combined health-monitoring concepts with a web dashboard and mission simulation. The team used AI-assisted development tools to support implementation and writing. The original source repository is private.
+## The product experience
 
-## Main features
-
-| Feature | Purpose |
+| Feature | What the user sees |
 | --- | --- |
-| Daily check-in | A concise structured form for recording wellbeing across five health areas. |
-| Individual baselines | Compares new entries against a person's earlier readings rather than a single population average. |
-| Explainable alerts | Presents WATCH and ACT alerts with reasons and suggested next steps. |
-| 3D visualization | Visual body-map and health dashboard interfaces. |
-| Trends and reports | Supports reviewing longitudinal patterns and weekly summaries. |
-| Mission console | Explores different simulated environments and crew scenarios. |
-| Communication simulation | Models offline queuing and later synchronization in a mission scenario. |
+| Crew Health Terminal | Start or resume a fictional mission; optionally load sample mission entries. |
+| Daily check-in | Ten sliders across five wellbeing domains, with a radar chart that updates with the input. |
+| Dashboard | Individual scores, daily trend views, readable status indicators and a comparison with a recent average. |
+| Interactive body map | Front and back views; select a body location and record discomfort severity. |
+| Longitudinal trends | Overall view plus five separate trends for sleep, mood, muscle pain, balance and symptoms. Missing days appear as a gap. |
+| Weekly reports | Compare two weeks and review summaries, observations and recorded check-ins. |
+| Streaks & badges | Visual feedback for check-in consistency and mission milestones. |
+| Mobile experience | Responsive navigation, compact dashboard, check-in, body map, reports and badges. |
 
-## Technology
+## How the workflow fits together
 
-React, TypeScript, TanStack Start, Tailwind CSS, shadcn/ui, Radix UI, three.js, Recharts, Vite and Vitest.
+**Start or resume session → Check in → Review radar and trends → Log body-map observations → Compare weekly summaries.**
 
-The public project description reports 82 automated tests; that test count is the team's reported result, not an independent certification of this application.
+The dashboard groups the five wellbeing areas into a single health shape, supporting both a quick overview and a closer review of individual categories. The feature set connects daily self-reporting to changes over time. The sample data in the gallery is entirely fictional.
 
-## Design, workflow and limitations
+| Daily health check-in | Body map |
+| --- | --- |
+| [![Check-in screen](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/Screenshots/04-check-in.png)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html) | [![Front body map](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/Screenshots/07-body-map.png)](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html) |
 
-`Crew check-in → Local history → Baseline and trend review → Explainable alert → Mission report`
+## Technical implementation
 
-The public description explains that the project uses browser-local storage. The mission environment and sensor inputs are simulated. It is a hackathon monitoring prototype, not a medical device or a clinically validated decision system. It does not replace medical judgment.
+- React, TypeScript and TanStack Start.
+- Tailwind CSS and responsive UI components.
+- Recharts for radar and longitudinal trend charts.
+- Browser-local storage for sample entries.
+- Vite and Vitest for development and automated testing.
 
-## Public project links
+The January 1, 2027 portfolio run captured all 28 views using a fictional crew member and sample entries. Nine automated tests passed in that local run. The official team's separate project description reports its own test count; neither is independent clinical validation. Mission and sensor scenarios are simulated.
 
-- [NASA Space Apps official project entry](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project)
-- [Application link published by the team](https://support.mumair.site)
-- [My LinkedIn project description](https://www.linkedin.com/in/mumair-cyber-expert/)
+## Responsible design & evidence
 
-Project source remains private; a public release would need to respect team ownership and remove any private credentials or data.
+Cosmo Vitals is a hackathon prototype, not a medical device or a validated diagnosis system. Sample scores illustrate the interface, not any person's actual health. Source code remains private and any public source release would require review of team ownership and dependencies.
+
+**[Browse all 28 screenshots with search, category filters and zoom](https://umair-project-showcase.pro-bo-9779.chatgpt.site/cosmo-vitals/index.html)**
+
+- [NASA Space Apps team entry](https://www.spaceappschallenge.org/2026/find-a-team/cosmo-vitals/?tab=project)
+- [Application URL published by the team](https://support.mumair.site)
+- [LinkedIn profile](https://www.linkedin.com/in/mumair-cyber-expert/)
 
 [Back to Featured Projects](../README.md)
