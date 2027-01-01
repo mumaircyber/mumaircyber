@@ -63,14 +63,19 @@
     <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/vanta-studio-light.svg">
     <img src="./portfolio-projects-v11/vanta-studio-dark.svg" width="49%" alt="Vanta Studio — 10-second rotating project visuals; JavaScript, Go, MediaPipe, WebGL, WebAssembly, WebCodecs, Mediabunny, HTML, CSS, Python (development tooling)">
   </picture></a>
+  <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/raahbin-ai.md"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/raahbin-ai-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/raahbin-ai-light.svg">
+    <img src="./portfolio-projects-v11/raahbin-ai-dark.svg" width="49%" alt="RaahBin AI — 16 actual v1.1 desktop screenshots rotate every 10 seconds; Python, Flask, YOLO, ONNX Runtime, SQLite, RDD2022, JavaScript, HTML, CSS, C, WebView2 and optional Google Drive">
+  </picture></a>
+</div>
+
+<div align="center">
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/network-security-lab.md"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/network-security-lab-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/network-security-lab-light.svg">
     <img src="./portfolio-projects-v11/network-security-lab-dark.svg" width="49%" alt="Network Security Lab — 10-second rotating project visuals; Kali Linux, Nmap, Wireshark, VMware, Metasploit, Gobuster">
   </picture></a>
-</div>
-
-<div align="center">
   <a href="https://github.com/mumaircyber/mumaircyber/blob/main/portfolio-proof/web-development.md"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./portfolio-projects-v11/web-development-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./portfolio-projects-v11/web-development-light.svg">
@@ -79,7 +84,7 @@
 </div>
 
 <p align="center">
-  <strong>Live project galleries:</strong> <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/">Cosmo Vitals · 28 screens</a> &nbsp; | &nbsp; <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/">Vanta Studio · 8 visuals</a>
+  <strong>Live project galleries:</strong> <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/">Cosmo Vitals · 28 screens</a> &nbsp; | &nbsp; <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/">Vanta Studio · 8 visuals</a> &nbsp; | &nbsp; <a href="https://umair-raahbin-ai-showcase.pro-bo-9779.chatgpt.site/">RaahBin AI · 16 screens</a>
 </p>
 
 ## Credentials & Achievements
