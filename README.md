@@ -83,20 +83,32 @@
   </picture></a>
 </div>
 
+## Live Project Galleries
+
 <p align="center">
-  <strong>Live project galleries:</strong> <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/">Tahafuz AI · 50 screens</a> &nbsp; | &nbsp; <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/">Cosmo Vitals · 28 screens</a> &nbsp; | &nbsp; <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/">Vanta Studio · 8 visuals</a> &nbsp; | &nbsp; <a href="https://umair-raahbin-ai-showcase.pro-bo-9779.chatgpt.site/">RaahBin AI · 16 screens</a>
+  <a href="https://umair-tahafuz-ai-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-tahafuz-ai.svg" width="24%" alt="Tahafuz AI — open live project gallery"></a>
+  <a href="https://umair-cosmo-vitals-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-cosmo-vitals.svg" width="24%" alt="Cosmo Vitals — open live project gallery"></a>
+  <a href="https://umair-vanta-studio-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-vanta-studio.svg" width="24%" alt="Vanta Studio — open live project gallery"></a>
+  <a href="https://umair-raahbin-ai-showcase.pro-bo-9779.chatgpt.site/"><img src="./portfolio-projects-v11/gallery-raahbin-ai.svg" width="24%" alt="RaahBin AI — open live project gallery"></a>
 </p>
 
 ## Credentials & Achievements
 
-| Cybersecurity & cloud | Technical learning & milestones |
+| Cybersecurity & professional training | Technical learning & engineering |
 | --- | --- |
-| ISC2 CC (completion reported; verification pending) | Cisco CCNA: Introduction to Networks |
-| NAVTTC CEH curriculum — Grade A+ | Cisco Programming Essentials in C++ |
-| National CERT Junior Cyber Defender | PVTC Level 3 Web Designing & Development |
-| Cisco Cybersecurity Essentials | Digital Pakistan Cybersecurity Hackathon — National Finals qualified |
-| Alkhidmat Advanced Cyber Security | Hackerverse DFIR CTF — 2,000/2,000, reported top 30 |
-| OPSWAT ICIP · Harvard CS50 cybersecurity | NASA Space Apps 2026 — Cosmo Vitals team project |
+| **ISC2 Certified in Cybersecurity (CC)** · completion reported; verification pending | **Cisco CCNA: Introduction to Networks** |
+| **NAVTTC Cyber Security (CEH curriculum)** · Grade A+ | **Cisco Programming Essentials in C++** |
+| **National CERT Junior Cyber Defender** | **PVTC Level 3 Web Designing & Development** |
+| **Cisco Cybersecurity Essentials** | **OPSWAT ICIP** |
+| **Alkhidmat Advanced Cyber Security** | **Harvard CS50 Cybersecurity** · coursework |
+
+### Competitions & project milestones
+
+| Achievement | Highlight |
+| --- | --- |
+| Digital Pakistan Cybersecurity Hackathon | National Finals qualification reported |
+| Hackerverse DFIR CTF | **2,000/2,000** · global top 30 reported |
+| NASA Space Apps 2026 | **Cosmo Vitals** team project |
 
 [View full credentials, evidence and training →](./portfolio-proof/credentials.md)
 
